@@ -5,3 +5,10 @@
 https://docs.djangoproject.com/en/1.8/intro/tutorial01/
 
 http://tutorial.djangogirls.org/
+
+
+## Licenses
+
+http://wiki.openmod-initiative.org/wiki/Choosing_a_license
+
+https://help.github.com/articles/open-source-licensing/
