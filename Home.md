@@ -12,3 +12,8 @@ http://tutorial.djangogirls.org/
 http://wiki.openmod-initiative.org/wiki/Choosing_a_license
 
 https://help.github.com/articles/open-source-licensing/
+
+
+## Data stuff
+
+http://sheetsu.com/
