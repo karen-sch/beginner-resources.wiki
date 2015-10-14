@@ -19,3 +19,8 @@ https://help.github.com/articles/open-source-licensing/
 http://sheetsu.com/
 
 https://parse.com/
+
+
+## Misc
+
+https://www.learnenough.com/command-line-tutorial
