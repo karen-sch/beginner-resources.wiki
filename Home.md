@@ -5,6 +5,8 @@ https://try.github.io
 
 https://rogerdudler.github.io/git-guide/index.de.html
 
+http://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
+
 ## Command Line
 https://www.learnenough.com/command-line-tutorial
 
