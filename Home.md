@@ -12,6 +12,8 @@ http://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
 ## Command Line
 https://www.learnenough.com/command-line-tutorial
 
+https://www.codecademy.com/learn/learn-the-command-line
+
 ## Django
 
 https://docs.djangoproject.com/en/1.8/intro/tutorial01/
