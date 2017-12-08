@@ -3,6 +3,8 @@
 ## Git
 https://try.github.io
 
+https://rogerdudler.github.io/git-guide/index.de.html
+
 ## Command Line
 https://www.learnenough.com/command-line-tutorial
 
