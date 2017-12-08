@@ -3,6 +3,8 @@
 ## Git
 https://try.github.io
 
+https://www.codecademy.com/learn/learn-git
+
 https://rogerdudler.github.io/git-guide/index.de.html
 
 http://product.hubspot.com/blog/git-and-github-tutorial-for-beginners
