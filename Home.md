@@ -14,6 +14,12 @@ https://www.learnenough.com/command-line-tutorial
 
 https://www.codecademy.com/learn/learn-the-command-line
 
+## Java
+https://www.codecademy.com/learn/learn-java
+
+## Android
+https://www.codeschool.com/courses/try-android
+
 ## Django
 
 https://docs.djangoproject.com/en/1.8/intro/tutorial01/
