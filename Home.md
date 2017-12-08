@@ -22,6 +22,8 @@ https://www.codeschool.com/courses/try-android
 
 https://caster.io/courses
 
+https://github.com/googlesamples/android-architecture
+
 ## Django
 
 https://docs.djangoproject.com/en/1.8/intro/tutorial01/
